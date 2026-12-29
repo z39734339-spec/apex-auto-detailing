@@ -1,6 +1,6 @@
 /**
  * Apex Auto Detailing & Ceramic Studio
- * GSAP clip-path image reveals, staggered line typography & inspection booking
+ * GSAP clip-path image reveals, staggered line typography, scroll-gated mobile bar & booking form
  */
 (function () {
   "use strict";
@@ -16,7 +16,41 @@
   window.addEventListener("scroll", syncHeader, { passive: true });
   syncHeader();
 
-  // 2. Mobile menu toggle
+  // 2. Show sticky mobile bottom bar ONLY after scrolling past hero section
+  const heroSection = document.getElementById("hero");
+  const mobileBar = document.getElementById("mobile-cta-bar");
+  const setMobileBarVisible = (visible) => {
+    if (!mobileBar) return;
+    mobileBar.classList.toggle("is-visible", visible);
+    mobileBar.setAttribute("aria-hidden", String(!visible));
+    if (visible) {
+      mobileBar.removeAttribute("inert");
+    } else {
+      mobileBar.setAttribute("inert", "");
+    }
+  };
+
+  if (heroSection && mobileBar) {
+    if ("IntersectionObserver" in window) {
+      const heroObserver = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            setMobileBarVisible(!entry.isIntersecting);
+          });
+        },
+        { threshold: 0.12 }
+      );
+      heroObserver.observe(heroSection);
+    } else {
+      const onScrollFallback = () => {
+        setMobileBarVisible(window.scrollY > heroSection.offsetHeight * 0.85);
+      };
+      window.addEventListener("scroll", onScrollFallback, { passive: true });
+      onScrollFallback();
+    }
+  }
+
+  // 3. Mobile menu toggle
   const menuToggle = document.getElementById("menu-toggle");
   const mobileNav = document.getElementById("mobile-nav");
   if (menuToggle && mobileNav) {
@@ -34,7 +68,7 @@
     });
   }
 
-  // 3. Hero video slot with reduced-motion guard
+  // 4. Hero video slot with reduced-motion guard
   const heroVideo = document.getElementById("hero-video");
   if (heroVideo) {
     if (prefersReducedMotion) {
@@ -51,7 +85,7 @@
     }, true);
   }
 
-  // 4. Footer year & minimum booking date
+  // 5. Footer year & minimum booking date
   const yearEl = document.getElementById("current-year");
   if (yearEl) {
     yearEl.textContent = String(new Date().getFullYear());
@@ -66,7 +100,7 @@
     dateInput.min = `${yyyy}-${mm}-${dd}`;
   }
 
-  // 5. Pre-select service from section links
+  // 6. Pre-select service from section links
   const serviceSelect = document.getElementById("service-select");
   document.querySelectorAll(".select-service-link").forEach((link) => {
     link.addEventListener("click", () => {
@@ -77,7 +111,7 @@
     });
   });
 
-  // 6. Inspection form validation & confirmation
+  // 7. Inspection form validation & confirmation
   const form = document.getElementById("inspection-form");
   const successPanel = document.getElementById("form-success");
   const successSummary = document.getElementById("success-summary");
@@ -134,7 +168,7 @@
       const ref = `APX-${Math.floor(1000 + Math.random() * 9000)}`;
       successSummary.textContent =
         `Reference ${ref} logged for ${fullName} — ${vehicle} (${service}) on ${date}. ` +
-        `Our Coimbatore advisor will contact ${phone} to confirm your slot.`;
+        `Our team will call ${phone} to confirm your free paint inspection.`;
 
       form.hidden = true;
       successPanel.hidden = false;
@@ -154,14 +188,13 @@
     }
   }
 
-  // 7. GSAP clip-path image reveals + staggered line typography
+  // 8. GSAP clip-path image reveals + staggered line typography
   if (!prefersReducedMotion && typeof window.gsap !== "undefined") {
     const gsap = window.gsap;
     if (typeof window.ScrollTrigger !== "undefined") {
       gsap.registerPlugin(window.ScrollTrigger);
     }
 
-    // Hero staggered entrance
     gsap.from(".hero-line", {
       yPercent: 105,
       opacity: 0,
@@ -172,7 +205,6 @@
     });
 
     if (typeof window.ScrollTrigger !== "undefined") {
-      // Clip-path directional image reveals
       document.querySelectorAll(".clip-reveal").forEach((el) => {
         gsap.fromTo(
           el,
@@ -180,19 +212,18 @@
           {
             clipPath: "inset(0% 0% 0% 0%)",
             opacity: 1,
-            duration: 1.05,
+            duration: 1.0,
             ease: "power3.inOut",
             clearProps: "clipPath,opacity",
             scrollTrigger: {
               trigger: el,
-              start: "top 84%",
+              start: "top 85%",
               once: true,
             },
           }
         );
       });
 
-      // Masked display heading line reveals
       document.querySelectorAll(".line-reveal").forEach((el) => {
         gsap.from(el, {
           yPercent: 100,
@@ -208,12 +239,11 @@
         });
       });
 
-      // Restrained upward fade for supporting copy/controls
       document.querySelectorAll(".reveal-up").forEach((el) => {
         gsap.from(el, {
-          y: 22,
+          y: 20,
           opacity: 0,
-          duration: 0.72,
+          duration: 0.7,
           ease: "power2.out",
           clearProps: "transform,opacity",
           scrollTrigger: {
