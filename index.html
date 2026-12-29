@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0E0F11" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='4' fill='%230E0F11'/%3E%3Cpath d='M18 5L30 29H24.5L18 15.8L11.5 29H6L18 5Z' stroke='%23D8DCE3' stroke-width='2'/%3E%3Cpath d='M12 24H24' stroke='%23B83227' stroke-width='2'/%3E%3C/svg%3E"
+  />
+  <title>Apex Auto Detailing &amp; Ceramic Studio | Coimbatore, Tamil Nadu</title>
+  <meta
+    name="description"
+    content="Precision automotive detailing studio in Coimbatore specializing in 9H Ceramic Coating, self-healing Paint Protection Film (PPF), and Deep Interior Steam Restoration. Book a free paint inspection."
+  />
+
+  <!-- Google Fonts: Space Grotesk (display) & Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Glassmorphic Sticky Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Apex Auto Detailing and Ceramic Studio home">
+        <svg class="brand-mark" width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <path d="M18 4L31 30H24.6L18 16.4L11.4 30H5L18 4Z" stroke="#D8DCE3" stroke-width="1.8" />
+          <path d="M11.5 24.5H24.5" stroke="#B83227" stroke-width="2" />
+        </svg>
+        <span class="brand-copy">
+          <span class="brand-name" translate="no">APEX</span>
+          <span class="brand-meta">Coimbatore Studio</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <a href="#ceramic">Ceramic Coating</a>
+        <a href="#ppf">PPF Armor</a>
+        <a href="#interior">Interior Steam</a>
+        <a href="#book">Free Inspection</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn-chamfer btn-call-header" href="tel:+919876543210" aria-label="Call +91 98765 43210">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          <span class="call-text">+91 98765 43210</span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-nav"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav aria-label="Mobile navigation">
+        <a href="#ceramic">9H Ceramic Coating</a>
+        <a href="#ppf">Paint Protection Film</a>
+        <a href="#interior">Interior Steam Restoration</a>
+        <a href="#standard">Studio Standard</a>
+        <a href="#book">Book Free Inspection</a>
+        <a class="mobile-nav-phone" href="tel:+919876543210">Call +91 98765 43210</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Full-Bleed Hero -->
+    <section class="hero" id="hero" aria-label="Apex Auto Detailing hero">
+      <div class="hero-media" aria-hidden="true">
+        <video
+          class="hero-video"
+          id="hero-video"
+          autoplay
+          loop
+          muted
+          playsinline
+          preload="none"
+          poster="assets/hero-studio.jpg"
+        >
+          <!-- Uncomment after generating assets/hero-loop.mp4 via colab_generate_hero_video.py -->
+          <!-- <source src="assets/hero-loop.mp4" type="video/mp4" /> -->
+        </video>
+        <img
+          class="hero-backdrop"
+          src="assets/hero-studio.jpg"
+          alt=""
+          width="1920"
+          height="1080"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="line-mask">
+            <h1 class="hero-title hero-line">Built to preserve factory perfection</h1>
+          </div>
+          <div class="line-mask">
+            <p class="hero-lead hero-line">
+              Apex Auto Detailing &amp; Ceramic Studio is Coimbatore&rsquo;s climate-controlled atelier for 9H ceramic coating, self-healing PPF, and dry vapor interior restoration.
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-action-panel hero-line">
+          <div class="hero-cta-row">
+            <a class="btn-chamfer btn-primary" href="#book">Book Free Paint Inspection</a>
+            <a class="btn-chamfer btn-ghost" href="tel:+919876543210">Call Studio</a>
+          </div>
+          <div class="hero-facts">
+            <div>
+              <span class="fact-label">Studio</span>
+              <span class="fact-val">Coimbatore, Tamil Nadu</span>
+            </div>
+            <div>
+              <span class="fact-label">Direct Line</span>
+              <a class="fact-val tabular" href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Asymmetric 60/40 Split: 9H Ceramic Coating -->
+    <section class="feature-band" id="ceramic" aria-labelledby="ceramic-heading">
+      <div class="container split-60-40">
+        <div class="media-stack">
+          <div class="media-frame clip-reveal">
+            <img
+              src="assets/service-ceramic.jpg"
+              alt="Hydrophobic water beading on a freshly applied 9H ceramic coated black hood"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+          </div>
+          <div class="overlap-spec reveal-up">
+            <div class="spec-item">
+              <span class="spec-value tabular">9H</span>
+              <span class="spec-key">SiO&#x2082; Hardness</span>
+            </div>
+            <div class="spec-divider" aria-hidden="true"></div>
+            <div class="spec-item">
+              <span class="spec-value">IR Cured</span>
+              <span class="spec-key">Thermal Bond</span>
+            </div>
+            <div class="spec-divider" aria-hidden="true"></div>
+            <div class="spec-item">
+              <span class="spec-value">Extreme</span>
+              <span class="spec-key">Water Beading</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="copy-column">
+          <p class="section-tag reveal-up">Surface Chemistry</p>
+          <div class="line-mask">
+            <h2 class="display-heading line-reveal" id="ceramic-heading">9H Ceramic Coating</h2>
+          </div>
+          <p class="body-copy reveal-up">
+            Before any coating touches your clear coat, every panel undergoes de-ionized decontamination and multi-stage machine polishing. The SiO&#x2082; matrix chemically locks in optical gloss while repelling monsoon mineral deposits, UV oxidation, and road film.
+          </p>
+          <ul class="detail-list reveal-up">
+            <li>High-contact-angle hydrophobic barrier simplifies weekly maintenance</li>
+            <li>Infrared lamp curing inside a sealed, positive-pressure bay</li>
+            <li>Resists bird droppings, tree sap, and light wash marring</li>
+          </ul>
+          <a class="inline-action select-service-link reveal-up" href="#book" data-service="9H Ceramic Coating">
+            <span>Schedule Ceramic Inspection</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <div class="hairline-sep container" aria-hidden="true"></div>
+
+    <!-- Reversed Asymmetric 40/60 Split: Paint Protection Film (PPF) -->
+    <section class="feature-band" id="ppf" aria-labelledby="ppf-heading">
+      <div class="container split-40-60">
+        <div class="copy-column copy-order-first">
+          <p class="section-tag reveal-up">Physical Armor</p>
+          <div class="line-mask">
+            <h2 class="display-heading line-reveal" id="ppf-heading">Paint Protection Film</h2>
+          </div>
+          <p class="body-copy reveal-up">
+            Optically clear 8 mil aliphatic TPU absorbs highway gravel, bumper scuffs, and tight urban brush marks without altering your factory shade. Ambient heat effortlessly heals fine swirl lines back to a glass-smooth surface.
+          </p>
+          <ul class="detail-list reveal-up">
+            <li>Precision computer-plotted patterns with tucked, seamless edges</li>
+            <li>Choose crystal gloss transparency or architectural stealth satin</li>
+            <li>UV-stabilized top coat formulated to resist yellowing</li>
+          </ul>
+          <a class="inline-action select-service-link reveal-up" href="#book" data-service="Paint Protection Film (PPF)">
+            <span>Schedule PPF Assessment</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="media-stack media-offset">
+          <div class="offset-backdrop" aria-hidden="true"></div>
+          <div class="media-frame clip-reveal">
+            <img
+              src="assets/service-ppf.jpg"
+              alt="Technician applying clear paint protection film onto the sculpted front fender of a black coupe"
+              width="1200"
+              height="900"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full-Bleed Split: Deep Interior Steam Restoration -->
+    <section class="interior-band" id="interior" aria-labelledby="interior-heading">
+      <div class="interior-media clip-reveal">
+        <img
+          src="assets/service-interior.jpg"
+          alt="Sports car leather and Alcantara cabin undergoing dry vapor steam sanitization"
+          width="1200"
+          height="900"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="interior-content">
+        <div class="interior-inner">
+          <p class="section-tag reveal-up">Cabin Preservation</p>
+          <div class="line-mask">
+            <h2 class="display-heading line-reveal" id="interior-heading">Deep Interior Steam Restoration</h2>
+          </div>
+          <p class="body-copy reveal-up">
+            Pressurized dry vapor at <span class="tabular">160&#x00B0;C</span> sanitizes perforated leather, Alcantara bolsters, stitching, and climate vents with minimal moisture. Surfaces are finished with matte, non-greasy UV conditioners that restore original factory tactility.
+          </p>
+          <dl class="interior-specs reveal-up">
+            <div>
+              <dt>Vapor Temperature</dt>
+              <dd class="tabular">160&#x00B0;C Dry</dd>
+            </div>
+            <div>
+              <dt>Material Safety</dt>
+              <dd>Leather &amp; Alcantara</dd>
+            </div>
+            <div>
+              <dt>Surface Finish</dt>
+              <dd>OEM Satin Matte</dd>
+            </div>
+          </dl>
+          <a class="inline-action select-service-link reveal-up" href="#book" data-service="Deep Interior Steam Restoration">
+            <span>Book Interior Restoration</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M5 12h14" />
+              <path d="m12 5 7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hairline Studio Standard (No repetitive cards or numbered markers) -->
+    <section class="standard-band" id="standard" aria-labelledby="standard-heading">
+      <div class="container">
+        <div class="standard-intro">
+          <p class="section-tag reveal-up">How We Work</p>
+          <div class="line-mask">
+            <h2 class="display-heading line-reveal" id="standard-heading">Engineering discipline in every bay</h2>
+          </div>
+        </div>
+
+        <div class="standard-row">
+          <article class="standard-col reveal-up">
+            <h3>Digital Paint Depth Audit</h3>
+            <p>
+              Every free inspection maps clear-coat thickness across panels with calibrated micron gauges under color-matched Scangrip lighting before recommending correction.
+            </p>
+          </article>
+          <article class="standard-col reveal-up">
+            <h3>Dust-Isolated Environment</h3>
+            <p>
+              Temperature and humidity controlled enclosures limit airborne contamination so optical film and ceramic coatings cure cleanly against South Indian heat.
+            </p>
+          </article>
+          <article class="standard-col reveal-up">
+            <h3>Long-Term Aftercare</h3>
+            <p>
+              At handover, you receive a tailored wash schedule and scheduled check-in reminders to keep hydrophobic tension and edge clarity intact.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <div class="hairline-sep container" aria-hidden="true"></div>
+
+    <!-- Free Paint Inspection Booking -->
+    <section class="book-band" id="book" aria-labelledby="book-heading">
+      <div class="container book-grid">
+        <div class="book-info">
+          <p class="section-tag reveal-up">Complimentary Evaluation</p>
+          <div class="line-mask">
+            <h2 class="display-heading line-reveal" id="book-heading">Book your free paint inspection</h2>
+          </div>
+          <p class="body-copy reveal-up">
+            Reserve a private 20-minute paint and interior review at our Coimbatore studio. Call directly for same-week availability or send your vehicle details below.
+          </p>
+
+          <div class="contact-strip reveal-up">
+            <div class="contact-block">
+              <span class="contact-label">Direct Phone</span>
+              <a class="contact-phone tabular" href="tel:+919876543210">+91 98765 43210</a>
+            </div>
+            <div class="contact-block">
+              <span class="contact-label">Studio Hours</span>
+              <span class="contact-text">Monday to Saturday, 9:30 AM &ndash; 7:30 PM</span>
+            </div>
+            <div class="contact-block">
+              <span class="contact-label">Location</span>
+              <span class="contact-text">Coimbatore, Tamil Nadu</span>
+            </div>
+            <a class="btn-chamfer btn-ghost contact-call-cta" href="tel:+919876543210">Tap to Call Now</a>
+          </div>
+        </div>
+
+        <div class="book-form-panel reveal-up">
+          <form class="inspection-form" id="inspection-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="full-name">Full Name</label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  placeholder="e.g. Karthik Sundaram"
+                  autocomplete="name"
+                  required
+                />
+                <span class="field-error" id="error-full-name" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="phone-number">Phone Number</label>
+                <input
+                  type="tel"
+                  id="phone-number"
+                  name="phoneNumber"
+                  placeholder="+91 98765 43210"
+                  autocomplete="tel"
+                  inputmode="tel"
+                  required
+                />
+                <span class="field-error" id="error-phone-number" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="vehicle-model">Vehicle Make &amp; Model</label>
+                <input
+                  type="text"
+                  id="vehicle-model"
+                  name="vehicleModel"
+                  placeholder="e.g. Porsche Macan"
+                  autocomplete="off"
+                  required
+                />
+                <span class="field-error" id="error-vehicle-model" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="preferred-date">Preferred Date</label>
+                <input
+                  type="date"
+                  id="preferred-date"
+                  name="preferredDate"
+                  required
+                />
+                <span class="field-error" id="error-preferred-date" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="service-select">Service of Interest</label>
+              <select id="service-select" name="service" required>
+                <option value="9H Ceramic Coating">9H Ceramic Coating</option>
+                <option value="Paint Protection Film (PPF)">Paint Protection Film (PPF)</option>
+                <option value="Deep Interior Steam Restoration">Deep Interior Steam Restoration</option>
+                <option value="Full Protection Consultation">Full Protection Consultation</option>
+              </select>
+            </div>
+
+            <div class="form-field">
+              <label for="notes">Notes <span class="label-optional">(Optional)</span></label>
+              <textarea
+                id="notes"
+                name="notes"
+                rows="3"
+                placeholder="Share paint color, delivery date, or specific swirl concerns&#x2026;"
+              ></textarea>
+            </div>
+
+            <button class="btn-chamfer btn-primary btn-submit" type="submit">Request Free Inspection</button>
+
+            <p class="form-footnote">
+              No deposit required. Prefer a direct call? <a href="tel:+919876543210">+91 98765 43210</a>
+            </p>
+          </form>
+
+          <div class="form-success" id="form-success" hidden role="status" aria-live="polite">
+            <div class="success-badge" aria-hidden="true">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#B83227" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 6 9 17l-5-5" />
+              </svg>
+            </div>
+            <h3>Inspection Request Received</h3>
+            <p id="success-summary">
+              Thank you. Our Coimbatore studio advisor will call you shortly to confirm your slot.
+            </p>
+            <div class="success-actions">
+              <a class="btn-chamfer btn-primary" href="tel:+919876543210">Call Studio Now</a>
+              <button class="btn-chamfer btn-ghost" id="reset-form-btn" type="button">Submit Another Vehicle</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name" translate="no">APEX</span>
+        <span class="footer-address">Auto Detailing &amp; Ceramic Studio &ndash; Coimbatore, Tamil Nadu</span>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#ceramic">Ceramic</a>
+        <a href="#ppf">PPF</a>
+        <a href="#interior">Interior</a>
+        <a href="#book">Inspection</a>
+        <a class="tabular" href="tel:+919876543210">+91 98765 43210</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Apex Auto Detailing &amp; Ceramic Studio.</p>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Action Bar -->
+  <div class="mobile-cta-bar" aria-label="Quick booking actions">
+    <a class="mobile-call" href="tel:+919876543210">Call +91 98765 43210</a>
+    <a class="mobile-book" href="#book">Free Inspection</a>
+  </div>
+
+  <!-- GSAP 3 + ScrollTrigger -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
